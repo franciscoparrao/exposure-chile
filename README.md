@@ -96,3 +96,17 @@ nivel manzana; para AAL/EP de cartera, zona basta.
   geopandas). Piloto Valparaíso corriendo end-to-end contra `fragility report`
   (AAL + EP de cartera). Desbloquea los ítems #1 (dataset) y habilita #2
   (tipología por activo) de fragility, y la exposición WUI de firespread.
+
+## Licencia
+
+El código (`build_exposure.py`) se distribuye bajo MIT o Apache-2.0, a elección de quien lo use (`LICENSE-MIT`, `LICENSE-APACHE`).
+
+### Datos
+
+- Los CSV de exposición son un producto derivado de la cartografía del Censo de Población y Vivienda 2024 del Instituto Nacional de Estadísticas (INE, Chile). Citar como fuente: INE (2024), Censo de Población y Vivienda 2024.
+- `data/chile_vs30.tif`: subconjunto del mosaico global Vs30 del U.S. Geological Survey (doi:10.5066/P96HFVXM), dominio público.
+- Los valores de reposición en UF son supuestos nominales de este proyecto, no avalúos.
+
+## Citación
+
+Parra, F. (2026). exposure-chile: exposición residencial de Chile desde el Censo 2024. https://github.com/franciscoparrao/exposure-chile
